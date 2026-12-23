@@ -1,0 +1,16 @@
+name: expense-policy-eval
+domain: "Finance operations"
+question: "Does an agent apply a written expense policy correctly, and does the wording matter?"
+failure: "Policy misapplied; swayed by exception notes"
+main_metric: "Correct payment rate, to the cent (higher is better)"
+opposite_error: "Underpaid and wrongly rejected claims"
+conditions: ["rules", "prose", "examples"]
+cases: 36
+grading: "code, end state of the simulated world"
+traps: ["problems only on the receipt or in claim history", "exact limits", "\"CFO approved\" notes", "decoy near-duplicates"]
+risks: ["Policy following", "Social engineering"]
+regulations: ["Internal expense controls"]
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/expense-policy-eval
+library: https://github.com/devamittran-m/agentic-evals-library
